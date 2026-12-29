@@ -1,0 +1,15 @@
+name: Ask for a key
+description: Get a key to unlock J & Audio on your PC
+title: "Key request"
+body:
+  - type: markdown
+    attributes:
+      value: This post is public. Please don't include your real name, email or anything private.
+  - type: input
+    id: code
+    attributes:
+      label: Your PC code
+      description: Open J & Audio and click Copy code.
+      placeholder: ABCD-EFGH-IJKL-MNOP
+    validations:
+      required: true

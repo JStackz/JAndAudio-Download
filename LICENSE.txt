@@ -1,0 +1,25 @@
+J & Audio License
+Copyright (c) 2026 JStackz. All rights reserved.
+
+"The app" means J & Audio, including its code, design, name and logo.
+
+You may
+- install and use the app on your own computers, if you got it from JStackz.
+
+You may not, without written permission from JStackz
+- share, upload, post, send or give copies of the app to anyone else
+- sell, rent or lend the app
+- change the app, or make other apps from it, except where the law allows it
+- remove or change this license or any copyright notice.
+
+Your own recordings, clips, sounds and settings belong to you, not to JStackz.
+
+If you break these rules, your permission to use the app ends and you must delete
+every copy you have.
+
+The app is provided "as is", without warranty of any kind. As far as the law allows,
+JStackz is not responsible for any damage or loss that comes from using it.
+
+The app includes parts made by others: NAudio, RNNoise and Microsoft .NET. Those parts
+stay under their own licenses, which are in the "licenses" folder. Nothing in this
+license limits the rights those licenses give you.
