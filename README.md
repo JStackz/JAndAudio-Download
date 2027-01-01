@@ -11,10 +11,12 @@ A Windows mixer, voice changer, soundboard and instant-replay clipper for Discor
 ## What it does
 
 - **Mixer:** separate volume, mute and routing for your mic, Discord, games, music and browser.
-- **Voice effects:** clean mic presets, plus Deep, Robot, HardTune, 8-Bit, Radio and more.
+- **Voice effects:** clean mic presets, plus Autotune, Deep, Robot, 8-Bit, Radio and more.
 - **Soundboard:** play your own sounds into the call with a click or a hotkey.
 - **Clips:** save the last moments of your game, Discord or screen with one key.
 - **Ducking:** turns music and games down while someone is talking.
+- **Even voices:** brings quiet and loud people on Discord closer together.
+- **Mic test:** hear how you sound to others before you join a call.
 
 | Effects | Soundboard | Clips |
 |---|---|---|
@@ -24,8 +26,11 @@ A Windows mixer, voice changer, soundboard and instant-replay clipper for Discor
 
 1. Download the zip, extract all of it, then open `JAndAudio.exe`. The app isn't signed, so Windows may warn about an unknown publisher. If you're happy to run it: **More info > Run anyway**.
 2. Get a key (below) and paste it in.
-3. Pick your microphone, headset and apps in J & Audio.
-4. To use it in Discord, install the free [VB-CABLE](https://vb-audio.com/Cable/) and restart your PC. In J & Audio, set **B1 (Virtual Mic)** to **CABLE Input**. In Discord, under **Voice & Video**, set your input device to **CABLE Output**.
+3. Install the free [VB-CABLE](https://vb-audio.com/Cable/) and restart your PC. Discord needs it to hear J & Audio.
+4. Follow the **setup helper**. It checks your mic, headphones, VB-CABLE and Discord, and says what's wrong. If it doesn't open by itself, go to **Devices > Setup helper**.
+5. In Discord, under **Voice & Video**, set your input device to **CABLE Output** and your output device to your headphones.
+
+**Updating:** quit the old version first (right-click its icon near the clock > **Quit**), then open the new one. Your settings and key stay.
 
 ## Get a key
 
@@ -41,6 +46,7 @@ Keys are made by hand, so a reply can take a while, and not every request will g
 
 - Get people's OK before recording their calls, cameras or streams.
 - Unlocking works offline, and the key check sends nothing anywhere.
+- J & Audio looks at this page when it starts and every 12 hours to see if there's a new version. It never downloads anything by itself, and you can turn that off in **Settings**.
 - VB-CABLE is a separate program by VB-Audio and isn't included.
 
 ## License
