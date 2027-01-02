@@ -19,7 +19,7 @@ A Windows mixer, voice changer, soundboard and instant-replay clipper for Discor
 - **Mic test:** hear how you sound to others before you join a call.
 - **Spotify:** see and control what's playing, with hotkeys too.
 - **Phone control:** run your pads, mutes and volumes from your phone on your home Wi-Fi.
-- **Moving backgrounds:** Flames, Lightning storm, Aurora and more.
+- **Backgrounds:** moving ones like Flames, Lightning storm and Aurora, or your own picture.
 
 | Effects | Soundboard | Clips |
 |---|---|---|
