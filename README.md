@@ -17,6 +17,9 @@ A Windows mixer, voice changer, soundboard and instant-replay clipper for Discor
 - **Ducking:** turns music and games down while someone is talking.
 - **Even voices:** brings quiet and loud people on Discord closer together.
 - **Mic test:** hear how you sound to others before you join a call.
+- **Spotify:** see and control what's playing, with hotkeys too.
+- **Phone control:** run your pads, mutes and volumes from your phone on your home Wi-Fi.
+- **Moving backgrounds:** Flames, Lightning storm, Aurora and more.
 
 | Effects | Soundboard | Clips |
 |---|---|---|
