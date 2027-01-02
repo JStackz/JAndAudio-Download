@@ -14,6 +14,7 @@ A Windows mixer, voice changer, soundboard and instant-replay clipper for Discor
 - **Voice effects:** clean mic presets, plus Autotune, Deep, Robot, 8-Bit, Radio and more.
 - **Soundboard:** play your own sounds into the call with a click or a hotkey.
 - **Clips:** save the last moments of your game, Discord or screen with one key.
+- **Sessions:** record a whole call or game night, with a separate sound file for each input and video if you want it.
 - **Ducking:** turns music and games down while someone is talking.
 - **Even voices:** brings quiet and loud people on Discord closer together.
 - **Mic test:** hear how you sound to others before you join a call.
