@@ -4,7 +4,7 @@ title: "Key request"
 body:
   - type: markdown
     attributes:
-      value: This post is public. Please don't include your real name, email or anything private.
+      value: Quicker on Discord, just message jbandz9540. This post is public, so please don't include your real name, email or anything private.
   - type: input
     id: code
     attributes:

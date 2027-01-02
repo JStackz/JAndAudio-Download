@@ -36,11 +36,13 @@ A Windows mixer, voice changer, soundboard and instant-replay clipper for Discor
 
 Each key works on one PC.
 
-1. Open J & Audio and click **Copy code**.
-2. [Ask for a key here](https://github.com/JStackz/JAndAudio-Download/issues/new?template=key-request.yml) and paste the code. You need a free GitHub account.
+1. Add **jbandz9540** on Discord.
+2. Open J & Audio, click **Copy code**, and send them the code.
 3. When you get a reply with your key, paste it into J & Audio and click **Unlock**.
 
-Keys are made by hand, so a reply can take a while, and not every request will get one. Requests are public, but the code is only a scrambled ID and a key only works on the PC it was made for. A new PC, or reinstalling Windows, needs a new key.
+Keys are made by hand, so a reply can take a while, and not every request will get one. The code is only a scrambled ID, and a key only works on the PC it was made for. A new PC, or reinstalling Windows, needs a new key.
+
+No Discord? [Ask here instead](https://github.com/JStackz/JAndAudio-Download/issues/new?template=key-request.yml) with a free GitHub account. Those requests are public.
 
 ## Good to know
 
